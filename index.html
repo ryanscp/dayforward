@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DayForward is a simple iPhone calendar with customizable widgets.">
+  <title>DayForward · Privacy Policy & Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #f9f6f2;
+      --surface: #fffdfa;
+      --ink: #241d24;
+      --muted: #665b65;
+      --line: #e8dfe1;
+      --accent: #8e4866;
+      --wash: #f1e4e8;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #181418;
+        --surface: #231d24;
+        --ink: #faf2ee;
+        --muted: #d0c2cc;
+        --line: #44333f;
+        --accent: #f0b1c9;
+        --wash: #362531;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.65; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    .shell { width: min(820px, 100% - 40px); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-block: 20px; }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--ink); text-decoration: none; letter-spacing: -.02em; }
+    nav { display: flex; gap: 24px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+    nav a:hover { color: var(--ink); }
+    .article { padding-block: 48px 72px; }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 .35em; }
+    h2 { font-size: 1.45rem; line-height: 1.2; letter-spacing: -.025em; margin: 2em 0 .6em; }
+    p { margin: 0 0 1em; color: var(--muted); }
+    .meta { font-size: .9rem; margin-bottom: 2em; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 24px; margin-top: 2.5em; }
+    .card h2 { margin-top: 0; }
+    .button { display: inline-block; padding: .65em 1.2em; margin-top: .4rem; border-radius: 100px; background: var(--wash); color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell bar">
+      <a class="brand" href="#">DayForward</a>
+      <nav aria-label="Main">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell article">
+    <section id="privacy">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated December 12, 2026 · Developed by Chin Pok Ryan Siu</p>
+      <p>DayForward is an iPhone calendar. The app has no DayForward account, advertising, tracking or analytics service. The developer does not receive your calendar data, location or app preferences.</p>
+
+      <h2>Calendar Access</h2>
+      <p>If you grant calendar access, DayForward reads events from calendars configured on your iPhone and can create, edit or delete events where that calendar permits it. Your calendar provider, such as iCloud or Google, may synchronize changes through your device’s calendar settings. Your provider’s privacy policy governs its handling of that data.</p>
+
+      <h2>What Stays on Your Device</h2>
+      <p>DayForward stores preferences locally and keeps a local copy of visible event times and all-day status for its widgets. It includes titles only if you enable that setting. Turning off calendar access causes DayForward to clear the shared calendar snapshot when it next detects the change. Widgets disregard snapshots that are more than seven days old.</p>
+      <p>You can optionally allow foreground location access to orient the moon. DayForward keeps only your hemisphere. You can disable that option in the app or revoke permission in iPhone Settings.</p>
+
+      <h2>Your Choices</h2>
+      <p>Choose which calendars DayForward displays, hide widget titles, or revoke calendar or location access in iPhone Settings. Removing the app removes its local app data. Events saved to your calendar remain under your calendar provider’s controls.</p>
+    </section>
+
+    <section id="support" class="card">
+      <h2>Support &amp; Contact</h2>
+      <p>Need help with calendars, Google Calendar sync, widget refresh or appearance? If you contact support, please include your iPhone model, iOS version and a short description of what happened (crop any private calendar details from screenshots).</p>
+      <p>Contact email: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+      <a class="button" href="mailto:YOUR_EMAIL@example.com?subject=DayForward%20Support">Email Support</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell bar">
+      <span>© 2026 Chin Pok Ryan Siu · DayForward</span>
+      <span>iPhone Calendar &amp; Widgets</span>
+    </div>
+  </footer>
+</body>
+</html>
